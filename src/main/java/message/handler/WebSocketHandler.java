@@ -23,6 +23,7 @@ public class WebSocketHandler extends TextWebSocketHandler {
 
         System.out.println("[handleTextMessage] message "+ message.getPayload());
 
+/*
         new Timer().scheduleAtFixedRate(new TimerTask() {
             @Override
             public void run() {
@@ -34,6 +35,8 @@ public class WebSocketHandler extends TextWebSocketHandler {
             }
           }, 2000L, 2000L
         );
+        */
+
     }
 
     @Override
