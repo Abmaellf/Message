@@ -11,16 +11,16 @@ import java.util.TimerTask;
 public class TimeLoop {
     @Autowired StringGenerator stringGenerator;
 
-    @PostConstruct
-    void init() {
-        new Timer().scheduleAtFixedRate(new TimerTask() {
-            @Override
-            public void  run() {
-                String simple = stringGenerator.buildSimpleString();
-                String cached = stringGenerator.buildCachedString();
-
-                System.out.println("Simple: "+simple + " cached: "+cached);
-            }
-        }, 2000L, 2000L);
-    }
+//    @PostConstruct
+//    void init() {
+//        new Timer().scheduleAtFixedRate(new TimerTask() {
+//            @Override
+//            public void  run() {
+//                String simple = stringGenerator.buildSimpleString();
+//                String cached = stringGenerator.buildCachedString();
+//
+//                System.out.println("Mensagem automatica de package:cachetest/TimerLoop.java: "+simple + " cached: "+cached);
+//            }
+//        }, 2000L, 2000L);
+//    }
 }
